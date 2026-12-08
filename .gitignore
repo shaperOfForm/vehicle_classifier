@@ -1,0 +1,20 @@
+# Training data and generated artifacts
+train/
+car.zip
+truck.zip
+airplane.zip
+best_model.zip
+*.keras
+
+# Python and notebook runtime files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
